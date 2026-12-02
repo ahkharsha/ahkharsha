@@ -1,83 +1,44 @@
-<h1 align="center">Hi 👋, I'm A Harsha Kumar</h1>
-<h3 align="center">Social Technologist & Youth Leader | Building for Global Health & Economic Security 🌍</h3>
+### A Harsha Kumar
+
+**Machine Learning Systems | Edge AI | Distributed Data Engineering**
+B.Tech. Computer Science & Engineering, Vellore Institute of Technology (CGPA 9.04 / 10.0, 2026)
+
+[Portfolio](https://harshakumar.vercel.app/) | [Google Scholar](https://scholar.google.com/citations?user=sQfa3UUAAAAJ&hl) | [ORCID](https://orcid.org/0009-0002-8354-8145) | [Email](mailto:ahkharsha@gmail.com)
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Social+Technologist;Health+Advocate;Economic+Security;Edge+Computing+Innovator&font=Montserrat&center=true&width=500&height=50&color=004e92&vCenter=true&pause=1000&size=24&duration=1000" alt="Typing SVG" />
-</p>
+### Research Focus
+
+My research examines how statistical learning and resource-constrained systems co-design interact when models move from clean benchmarks into shifted, low-memory, or safety-critical environments:
+
+- **Edge & TinyML Systems:** Sub-200 KB kernel anomaly detection (`WiMapper`, *IEEE Access* 2026), INT8 weather-aware grid forecasting (`ClimateEdge`, *Frontiers in AI* 2026), and 270.92M-parameter quantized SLMs on Raspberry Pi 5 (`CM-SLM`, *Frontiers in AI* 2026).
+- **Multimodal & Uncertainty-Aware ML:** Decoupled VLM + 3B LLM safety auditing (`Elyssa`, *Array* Elsevier 2026), adaptive conformal risk control under covariate shift (`WACRC`), and physics-informed variational operators (`VHP-Operator`).
+- **Clinical & Distributed Systems:** Multi-stream clinical EEG/EHR architectures (`CS-HNet`, `PolyMed`), C++ OpenDDS vehicular networking (DRDO CVRDE), and PySpark/FastAPI ML services (7-Eleven).
 
 ---
 
-### 🚀 About Me
-I leverage **AI, Blockchain, and Edge Computing** to solve critical challenges in **Maternal Health** and **Economic Security**. I am dedicated to bridging the digital divide via accessible, low-cost solutions for resource-constrained communities, leading diverse teams, and earning global recognition for Indian innovation at platforms like **IEEE YESIST12 (Tunisia)** and **DevCon (Thailand)**.
+### Selected Repositories
+
+| Repository | Domain | Focus |
+| :--- | :--- | :--- |
+| [`wimapper-project`](https://github.com/ahkharsha/wimapper-project) | Edge ML / Security | *IEEE Access* (2026) reproducibility suite for 188.5 KB RBF OC-SVM rogue-AP detection |
+| [`polymed-code`](https://github.com/ahkharsha/polymed-code) | Healthcare Systems | *Frontiers in Digital Health* (2025) LightGBM emergency model (0.8686 AUC) + access-control contracts |
+| [`rag-in-goa`](https://github.com/ahkharsha/rag-in-goa) | NLP / Retrieval Systems | FastAPI speculative RAG with ONNX embeddings and 1-bit binary-quantized FAISS |
+| [`retail-medallion-pipeline`](https://github.com/ahkharsha/retail-medallion-pipeline) | Distributed Data / ML | Modular PySpark/Databricks Bronze-Silver-Gold lakehouse, K-Means segmentation, and Text-to-SQL |
+| [`VHP-Operator`](https://github.com/ahkharsha/VHP-Operator) | Scientific / Clinical ML | Glass-box Variational Helmholtz Operator for cross-regime physiological waveform inversion |
+| [`WACRC`](https://github.com/ahkharsha/WACRC) | Trustworthy ML | Score-free Wasserstein-adaptive conformal risk control under streaming distribution shift |
+| [`cs-hnet-artifacts`](https://github.com/ahkharsha/cs-hnet-artifacts) | Clinical EEG ML | Electrode-equivariant & neuro-spectral 4-stream seizure detection (77.71K params, 820x real-time) |
 
 ---
 
-### 🏆 Social Impact Innovation
+### Selected Publications (9 Peer-Reviewed)
 
-#### 🩺 Global Health: [pregAthI](https://github.com/ahkharsha/pregAthI)
-**Dual-Mode Maternal Safety System** | *Embedded AI, IoT, Cellular*
-- **Challenge**: Conventional devices fail without smartphones, leaving pregnant women vulnerable during connection drops.
-- **Solution**: A dual-wearable ecosystem where the pendant switches to an autonomous **Edge AI Gateway** when phone connectivity fails, processing vitals locally to trigger cellular SOS alerts.
-- **Impact**: Grand Finalist of **IEEE YESIST12 (Tunisia)** & **SmartIDEAthon 2024**; Shortlisted for **MSME 5.0**; Patent Filed.
-
-#### 🏥 Health Security: [PolyMed](https://github.com/ahkharsha/PolyMed)
-**Blockchain Healthcare Platform** | *Next.js, Solidity, ZK-Proofs*
-- **Challenge**: Centralized databases are vulnerable to breaches; patients lack control over sensitive history.
-- **Solution**: Architecture using **Soulbound Tokens (SBTs)** for identity, granting patients sovereignty over their records.
-- **Impact**: Awarded **DevCon 2024 Bangkok Travel Scholarship** (Top 1% of global applicants).
-
-#### 🌾 Economic Security: Quantum-Enhanced Agri-Ledger (QAL)
-**Privacy-Preserving Federated Learning** | *Federated Learning, Blockchain*
-- **Challenge**: Smallholder farmers lack data sovereignty and verifiable proof of sustainable practices.
-- **Solution**: A privacy-preserving **Federated Learning model** that detects crop stress while securing farmer data ownership, allowing them to monetize data without compromising privacy.
-- **Impact**: Research framework submitted to **IEEE Access**.
-
----
-
-### 🏢 Experience
-
-- **University Teaching Assistant (UTA)** @ `Vellore Institute of Technology` *(Jul 2025 – Nov 2025)*
-  - Designed simplified curriculum modules to democratize coding access for non-technical freshman.
-  - Mentored 30+ students, significantly improving pass rates through peer-learning.
-  
-- **Research Intern** @ `Samsung R&D Institute` *(Aug 2024 – Jun 2025)*
-  - Developed robust AI watermarking pipelines to protect the "Creator Economy" and IP.
-  - Achieved **95% recovery rate** on intellectual property.
-
-- **IT Intern** @ `CVRDE, DRDO` *(Jun 2024 – Jul 2024)*
-  - Engineered secure networking solutions for combat vehicles, boosting subsystem reliability by **92.2%**.
-
----
-
-### 🌟 Leadership & Community
-
-- 🇹🇭 **Scholar, DevCon 2024 (Bangkok)**: Selected for travel scholarship; Honorable Mention at EDU Chain Hacker House.
-- 🇹🇳 **Global Finalist, IEEE YESIST12 (Tunisia)**: Led `pregAthI` to Grand Finale among 1000+ entries.
-- 🚧 **Road Safety Awareness Lead**: Partnered with local police for safety campaigns reaching 200+ students.
-- ⚜️ **Scouts & Guides Troop Leader**: Mentored junior scouts in disaster preparedness and service (6+ years).
-
----
-
-### 🧠 Competencies
-
-#### Strategic Leadership
-> Vision Planning • Theory of Change • Community Asset Mapping • Stakeholder Mobilization • Policy Advocacy • Impact Assessment (M&E) • Grant Writing
-
-#### Tech for Development (ICT4D)
-> Frugal Innovation • Ethical AI Governance • Decentralized Systems • Rapid Prototyping • Geospatial Mapping (GIS) • Inclusive UI/UX (WCAG)
-
----
-
-### 🌐 Let's Connect
-<p align="left">
-  <a href="https://www.linkedin.com/in/harsha-kumar-a-271a76203/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="mailto:ahkharsha@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail" alt="Email" /></a>
-  <a href="https://github.com/ahkharsha" target="_blank"><img src="https://img.shields.io/badge/GitHub-Follow_Me-12100E?style=for-the-badge&logo=github" alt="GitHub" /></a>
-</p>
-
----
-<p align="center">
-  <i>"Technology is best when it brings people together."</i>
-</p>
+- **Elyssa: A Multi-Modal Framework Integrating Facial Emotion Recognition and Fine-Tuned Language Models for Accessible Mental Health Support** — *Array* (Elsevier), 2026 (`First Author`, [`10.1016/j.array.2026.101277`](https://doi.org/10.1016/j.array.2026.101277))
+- **WiMapper: A Lightweight Kernel-Based Framework for Rogue Access Point Detection on Edge Devices** — *IEEE Access*, 2026 (`First Author`, [`10.1109/ACCESS.2026.3682631`](https://doi.org/10.1109/ACCESS.2026.3682631))
+- **ClimateEdge: A Lightweight Weather-Augmented LSTM Framework for Real-Time Demand Response in Climate-Stressed Smart Grids** — *Frontiers in Artificial Intelligence*, 2026 (`First Author`, [`10.3389/frai.2026.1918025`](https://doi.org/10.3389/frai.2026.1918025))
+- **A Fuzzy-Augmented Deep Learning Pipeline for Multilingual Natural Language Processing from Handwritten Script: A Tamil Case Study** — *Frontiers in Artificial Intelligence*, 2026 (`First Author`, [`10.3389/frai.2026.1859443`](https://doi.org/10.3389/frai.2026.1859443))
+- **Leveraging Small Language Models for Real-Time Decision Support in Climate-Induced Urban Mobility Disruptions** — *Frontiers in Artificial Intelligence*, 2026 (`Co-Author`, [`10.3389/frai.2026.1887442`](https://doi.org/10.3389/frai.2026.1887442))
+- **Perceptual Graph-Theoretic Semantic Communication for Highly Constrained Bandwidth Multimedia Transmission: A Hybrid Generative Approach** — *IEEE Access*, 2026 (`Co-Author`, [`10.1109/ACCESS.2026.3714499`](https://doi.org/10.1109/ACCESS.2026.3714499))
+- **A CNN-ViT Fusion Model for Tamper-Proof Watermarking Against Deepfake Images** — *IEEE INSPECT*, 2025 (`Co-Author`, [`10.1109/INSPECT67393.2025.11350906`](https://doi.org/10.1109/INSPECT67393.2025.11350906))
+- **Decentralized Digital Health Ecosystems: A Unified Architecture for AI-Enhanced Medical Record Management** — *Frontiers in Digital Health*, 2025 (`First Author`, [`10.3389/fdgth.2025.1685628`](https://doi.org/10.3389/fdgth.2025.1685628))
+- **The Quantum-Enhanced Agri-Ledger: A Simulation-Based Pathway to Incentivized Climate-Smart Agronomy** — *Frontiers in Agronomy*, 2026 (`First Author`, [`10.3389/fagro.2026.1768500`](https://doi.org/10.3389/fagro.2026.1768500))
